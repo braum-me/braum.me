@@ -14,7 +14,7 @@ const {
   title = "Stefan Braum · braum.me",
   description = "Stefan Braum. IT-Leadership, KI und Digitalisierung im Mittelstand.",
   ogImage = "default",
-  ogImageAlt = "braum.me · Stefan Braum · Deputy Global Head of IT/SAP, Founder Braum Consulting",
+  ogImageAlt = "braum.me · Stefan Braum · VP Global IT / Head of Global IT, Founder Braum Consulting",
 } = Astro.props;
 
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site ?? "https://braum.me").toString();
@@ -85,10 +85,10 @@ const sameAs = [
           "@id": "https://braum.me/#stefan-braum",
           name: "Stefan Braum",
           description:
-            "Stefan Braum ist IT-Leader und Unternehmensberater aus dem Mittelstand. Deputy Global Head of IT/SAP bei ODW-Elektrik, Gründer von Braum Consulting – Spezialist für IT-Leadership, KI-Integration und digitale Transformation im Mittelstand.",
-          jobTitle: "Deputy Global Head of IT/SAP",
+            "VP Global IT / Head of Global IT bei Eissmann Group Automotive. Founder Braum Consulting. IT-Leadership, KI und Digitalisierung im Mittelstand.",
+          jobTitle: "VP Global IT / Head of Global IT",
           worksFor: [
-            { "@type": "Organization", name: "ODW-Elektrik", url: "https://www.odw.de" },
+            { "@type": "Organization", name: "Eissmann Group Automotive" },
             contact.urlConsulting
               ? { "@type": "Organization", name: "Braum Consulting", url: contact.urlConsulting }
               : { "@type": "Organization", name: "Braum Consulting" },

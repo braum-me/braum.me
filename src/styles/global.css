@@ -362,6 +362,11 @@ body::after {
   color: rgba(242, 239, 228, 0.7);
 }
 
+/* Breaks between parts first, so the role line wraps before "@". */
+.sub-part {
+  display: inline-block;
+}
+
 /* ---- Link groups ---- */
 .link-groups {
   display: flex;
